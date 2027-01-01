@@ -32673,3 +32673,9 @@ timestamp,unix_ts,product_slug,product_name,spice_level,quantity,unlimited,sold_
 2027-01-01T04:12:39.655227-08:00,1798805559,crispy-lean,Extra Crispy Lean,mild,0,True,False
 2027-01-01T04:12:39.655299-08:00,1798805559,crispy-lean,Extra Crispy Lean,medium,0,True,False
 2027-01-01T04:12:39.655342-08:00,1798805559,crispy-lean,Extra Crispy Lean,spicy,0,True,False
+2027-01-01T12:01:08.546647-08:00,1798833668,crispy-savory,Medium Crispy Savory,mild,0,True,False
+2027-01-01T12:01:08.546727-08:00,1798833668,crispy-savory,Medium Crispy Savory,medium,0,True,False
+2027-01-01T12:01:08.546766-08:00,1798833668,crispy-savory,Medium Crispy Savory,spicy,0,True,False
+2027-01-01T12:01:08.924380-08:00,1798833668,crispy-lean,Extra Crispy Lean,mild,0,True,False
+2027-01-01T12:01:08.924452-08:00,1798833668,crispy-lean,Extra Crispy Lean,medium,0,True,False
+2027-01-01T12:01:08.924493-08:00,1798833668,crispy-lean,Extra Crispy Lean,spicy,0,True,False
